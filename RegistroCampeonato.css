@@ -1,0 +1,164 @@
+/* ---------- Fondo general ---------- */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #111;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+h1{
+    text-align: center;
+    color: #ffdd57;
+    margin-top: 1rem;
+    text-shadow: 0 0 10px rgba(255, 221, 87, 0.8);
+}
+h2{
+    text-align: center;
+    color: #ffdd57;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 10px rgba(255, 221, 87, 0.8);
+}   
+
+/* ---------- Contenedor general ---------- */
+.container {
+    display: grid;
+    grid-template-columns: 350px 1fr; /* Registro (izq) y escudos (der) */
+    gap: 2rem;
+    width: 100%;
+    max-width: 2000px;
+    margin: 2rem auto;
+
+}
+
+/* ---------- Registro de nombres ---------- */
+.registro {
+    background: #111;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(255, 165, 0, 0.4);
+    padding: 1rem;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.registro h2 {
+    text-align: center;
+    color: #ffdd57;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 10px rgba(255, 221, 87, 0.8);
+}
+
+.octavos {
+    display: grid;
+    list-style: none;
+    margin: 10px 
+}
+
+.octavos input {
+    padding: 0.5rem;
+    border: 2px solid #ffa500;
+    border-radius: 8px;
+    background: #222;
+    color: #fff;
+    font-weight: bold;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.octavos input:focus {
+    outline: none;
+    border-color: #ffdd57;
+    box-shadow: 0 0 10px rgba(255, 221, 87, 0.6);
+}
+
+/* Contenedor para cada registro de jugador */
+/* Contenedor general */
+.registros {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Cada registro en 2 columnas */
+.registro-jugador {
+    display: grid;
+    grid-template-columns: 1fr 50px; /* Input + imagen */
+    align-items: center;
+    gap: 10px;
+}
+
+/* Input */
+.registro-jugador input {
+    padding: 0.5rem;
+    border: 2px solid #ffa500;
+    border-radius: 8px;
+    background: #222;
+    color: #fff;
+    font-weight: bold;
+}
+
+/* Imagen */
+.registro-jugador img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #ffa500;
+}
+
+
+
+/* Botón de registrar */
+#btnRegistrarNombres{
+    width: 100%;
+    padding: 0.7rem;
+    border: none;
+    background: #ffa500;
+    color: #121212;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#registrarNombres:hover {
+    background: #ff7b00;
+    transform: scale(1.05);
+    color: #fff;
+}
+
+/* ---------- Selección de escudos ---------- */
+.tabla-imagenes {
+    margin-left: 40px;
+    margin-right: 40px; ;
+    display: grid;
+    grid-template-columns:  1fr 1fr 1fr; /* Tres columnas */
+    gap: 5px;
+    max-height: 500px;
+    overflow-y: auto;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #0a0a0a, #ee0707);
+    box-shadow: 0 0 15px rgba(255, 50, 50, 0.5);
+}
+
+/* Todas las imágenes (no es necesario listar cada id) */
+.tabla-imagenes img {
+    width: 100%;
+    max-width: 200px;
+    border-radius: 15px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: 0.3s;
+    margin: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.tabla-imagenes img:hover {
+    transform: scale(1.05);
+    border: 2px solid #ffa500;
+}
+
+.tabla-imagenes img.seleccionada {
+    border: 2px solid #00ff88;
+    box-shadow: 0 0 15px #00ff88;
+}

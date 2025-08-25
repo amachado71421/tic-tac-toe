@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="juegogato.css">
+</head>
+
+<body>
+  <!-- Marcador estilo partido -->
+  <div class="marcador">
+    <div class="equipo">
+      <label>JugadorX</label>
+      <h2 id="Jugador1"></h2>
+      <span id="Puntaje1">0</span>
+      <button onclick="sumarPunto('Puntaje1')">+1</button>
+    </div>
+
+    <div class="vs">VS</div>
+
+    <div class="equipo">
+      <label>JugadorO</label>
+      <h2 id="Jugador2"></h2>
+      <span id="Puntaje2">0</span>
+      <button onclick="sumarPunto('Puntaje2')">+1</button>
+    </div>
+
+    <div>
+      <button class="btnreiniciarPuntaje" onclick="reiniciarPuntaje()">Reiniciar Marcador</button>
+    </div>
+  </div>
+
+  <!-- Juego -->
+  <div class="Juego" id="Juego">
+    <h1>🎮 Tic Tac Toe</h1>
+    <div id="TablaDeJuego" class="TablaDeJuego">
+      <div id="casilla0"></div>
+      <div id="casilla1"></div>
+      <div id="casilla2"></div>
+      <div id="casilla3"></div>
+      <div id="casilla4"></div>
+      <div id="casilla5"></div>
+      <div id="casilla6"></div>
+      <div id="casilla7"></div>
+      <div id="casilla8"></div>
+    </div>
+    <p id="MensajeStatus" class="MensajeStatus">Empieza Jugador 1</p>
+    <button id="Ganadores">Ganadores</button>
+    <button id="Reiniciar">Reiniciar Juego</button>
+    <button id="TerminarPartidaDeJugadores">Terminar Partida</button>
+    <button id="Volver_al_Menú">Volver al Menú</button>
+  </div>
+
+  <script src="juegogato.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,148 @@
+/* Fondo general */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0a0a0a, #ee0707);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding: 2rem;
+}
+
+/* ---------- Marcador estilo partido ---------- */
+.marcador {
+  background: #111;
+  padding: 1.5rem 3rem;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  box-shadow: 0 0 20px rgba(255, 165, 0, 0.6);
+  margin-bottom: 2rem;
+}
+
+.equipo {
+  text-align: center;
+}
+
+.equipo h2 {
+  color: #ffa500;
+  margin-bottom: 0.5rem;
+}
+
+.equipo span {
+  display: block;
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 0.5rem 0;
+  color: #ffdd57;
+  text-shadow: 0 0 10px rgba(255, 221, 87, 0.8);
+}
+
+.equipo button {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #ffa500;
+  color: #121212;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.equipo button:hover {
+  background: #ff7b00;
+  transform: scale(1.1);
+  color: #fff;
+}
+
+.btnreiniciarPuntaje{
+     padding: 0.5rem 1rem;
+  border: none;
+  background: #ffa500;
+  color: #121212;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btnreiniciarPuntaje:hover {
+  background: #ff7b00;
+  transform: scale(1.1);
+  color: #fff;
+}
+
+.vs {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* ---------- Juego ---------- */
+.Juego {
+  text-align: center;
+}
+
+.Juego h1 {
+  margin-bottom: 1rem;
+  color: #ffdd57;
+  text-shadow: 0 0 10px rgba(255, 221, 87, 0.8);
+}
+
+/* Tablero 3x3 */
+.TablaDeJuego {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 5px;
+  justify-content: center;
+  margin: 1rem auto;
+}
+
+.TablaDeJuego div {
+  background: #222;
+  border: 2px solid #ffa500;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.TablaDeJuego div:hover {
+  background: #333;
+  transform: scale(1.05);
+}
+
+.Ganador {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+  color: #00ff88;
+  font-weight: bold;
+  text-shadow: 0 0 10px #00ff88;
+}
+
+/* Botones */
+.Juego button {
+  margin: 0.5rem;
+  padding: 0.5rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background: #ffa500;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.Juego button:hover {
+  background: #ff7b00;
+  color: #fff;
+  transform: scale(1.1);
+}

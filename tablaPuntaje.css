@@ -1,0 +1,107 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #121212;
+  color: #fff;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+  background-image: url(imagenes/pexels-anntarazevich-6412253.jpg);
+  background-size: cover;
+}
+
+.TablaDeGanadores {
+  background: #1f1f1f;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255, 165, 0, 0.5);
+  max-width: 600px;
+  margin: auto;
+}
+
+.TablaDeGanadores h1 {
+  color: #ffa500;
+  text-shadow: 0 0 10px rgba(255, 165, 0, 0.7);
+}
+
+.Ganador {
+  font-size: 1.5rem;
+  margin: 20px 0;
+  color: #ffdd57;
+  font-weight: bold;
+}
+
+.TablaDeGanadores button {
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  background: #ffa500;
+  color: #0b0b0b;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.TablaDeGanadores button:hover {
+  background: #ff7b00;
+  color: white;
+  transform: scale(1.05);
+}
+
+/**-----------------------------------**/
+
+
+.encabezado {
+    list-style: none; /* Quita los puntos */
+    display: flex; /* Los pone en línea */
+    gap: 30px; /* Espaciado entre columnas */
+    font-weight: bold;
+    border-bottom: 2px solid black; /* Línea como tabla */
+    padding: 5px;
+    }
+
+    /* Contenedor general */
+#Ganadores {
+  margin-top: 20px;
+  border: 2px solid #4a90e2;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f9f9f9;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Cada fila */
+.fila {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* 5 columnas iguales */
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  list-style: none;
+  margin: 0;
+}
+
+/* Última fila sin borde */
+.fila:last-child {
+  border-bottom: none;
+}
+
+/* Celdas */
+.fila li {
+  text-align: center;
+  font-size: 16px;
+  padding: 6px 0;
+  color: #333;
+}
+
+
+.encabezado li {
+  text-align: center;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+/* Efecto hover en filas */
+.fila:hover {
+  background: #eef6ff;
+  transition: 0.3s;
+}

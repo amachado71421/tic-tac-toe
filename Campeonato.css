@@ -1,0 +1,160 @@
+/* Fondo general */
+body {
+    list-style-type: none;
+    margin: 0;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url(imagenes/pexels-marcela-artola-1675360178-28454507.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    overflow-x: auto;
+}
+
+/* Campeonato como header centrado */
+.Campeonato {
+    font-size: 70px;
+    display: grid;
+    text-align: center;
+    color: #ffa500;
+    text-shadow: 0 0 10px rgba(255, 165, 0, 0.7);
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+/* Contenedor llaves con botón incluido */
+.llaves {
+    
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 80px;
+    background: #000000cc;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(255, 140, 0, 0.5);
+    flex-wrap: wrap;
+    /* Para que el botón no rompa el diseño */
+    position: relative;
+}
+
+/* Columnas izquierda y derecha */
+.side {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+/* Rondas */
+.round {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+}
+
+.round h2 {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    color: #ffa500;
+    text-shadow: 0 0 8px rgba(255, 165, 0, 0.7);
+}
+
+.round ul {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+/* Jugadores */
+.round li {
+    list-style: none;
+    background: rgba(0, 0, 0, 0.6);
+    border: 2px solid #ffa500;
+    padding: 8px 16px;
+    border-radius: 8px;
+    min-width: 140px;
+    text-align: center;
+    position: relative;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.round li:hover {
+    background: rgba(255, 140, 0, 0.2);
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 165, 0, 0.6);
+}
+
+/* Líneas llaves izquierda → derecha */
+.side.left .round li::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: -40px;
+    width: 40px;
+    height: 2px;
+    background: #ffa500;
+    box-shadow: 0 0 10px rgba(255, 165, 0, 0.7);
+}
+
+/* Líneas llaves derecha ← izquierda */
+.side.right .round li::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: -40px;
+    width: 40px;
+    height: 2px;
+    background: #ffa500;
+    box-shadow: 0 0 10px rgba(255, 165, 0, 0.7);
+}
+
+/* Final en el centro */
+.final {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+}
+
+.final ul {
+    list-style: none;
+}
+
+.final li {
+    background: #ffa500;
+    color: #0b0b0b;
+    padding: 12px 20px;
+    border-radius: 10px;
+    min-width: 160px;
+    font-weight: bold;
+    text-shadow: 0 0 6px rgba(0, 0, 0, 0.6);
+    box-shadow: 0 0 20px rgba(255, 165, 0, 0.6);
+}
+
+/* Botón centrado al final del cuadro */
+#btnGuardarCampeonato {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-weight: bold;
+    color: #fff;
+    background: #ffa500;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#btnGuardarCampeonato:hover {
+    background: #ff7f00;
+    box-shadow: 0 0 15px rgba(255, 165, 0, 0.7);
+}

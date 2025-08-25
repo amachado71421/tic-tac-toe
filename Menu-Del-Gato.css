@@ -1,0 +1,151 @@
+/* Estilos generales */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-image: url(imagenes/pexels-marcela-artola-1675360178-28454507.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Menú principal */
+#menu {
+  background: #000000e3;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 0 30px rgba(255, 140, 0, 0.4);
+  text-align: center;
+  width: 360px;
+}
+
+#menu h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #ffa500;
+  text-shadow: 0 0 12px rgba(255, 165, 0, 0.7);
+}
+
+.logo{
+  width:150px;
+  margin-bottom: 30px;
+}
+
+.btnsDificultad{
+  display: flex;
+  width: 250px;
+  align-items: center;
+  align-content: center;
+}
+
+/* Botones */
+#menu button {
+  background: #ffa500;
+  color: #0b0b0b;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  margin: 0.5rem 0;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+#menu button:hover {
+  background: #ff7b00;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255, 123, 0, 0.7);
+}
+
+/* Inputs */
+#menu input {
+  display: block;
+  width: 100%;
+  margin: 0.5rem 0;
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 2px solid #ffa500;
+  background: #0b0b0b;
+  color: #fff;
+  font-size: 1rem;
+}
+
+#menu input:focus {
+  border-color: #ff7b00;
+  box-shadow: 0 0 10px rgba(255, 123, 0, 0.6);
+}
+
+.pvpimage{
+  width: 200px;
+}
+
+.cpuimage{
+  width: 200px;
+  margin-top: 20px;
+}
+
+.iconoCampeonato{
+  width: 150px;
+  margin-top: 20px;
+  border-radius: 40px;
+}
+
+.trofeo{
+  width: 150px;
+  margin-top: 20px;
+  border-radius: 40px;
+}
+
+/* Labels de jugador 1 y 2*/
+#menu label {
+  display: block;
+  font-size: 0.9rem;
+  text-align: left;
+  color: #ddd;
+  width: 150px;
+}
+
+/* Botón verde de Iniciar */
+#menu button.Iniciar {
+  background: #28a745; /* Verde base */
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  padding: 0.8rem 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 340px;
+}
+
+#menu button.Iniciar:hover {
+  background: #218838; /* Verde más oscuro */
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(40, 167, 69, 0.7);
+}
+
+/* Listas */
+#menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 1.5rem;
+  width: 340px;
+}
+
+/* Sección oculta */
+.Oculto {
+  display: none;
+}
+
+/* Links dentro de botones */
+#menu a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}

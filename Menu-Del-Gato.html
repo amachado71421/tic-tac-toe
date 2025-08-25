@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="Menu-Del-Gato.css">
+</head>
+
+<body>
+  <!-- Menú -->
+  <div class="menu" id="menu">
+    <div>
+      <h1>🎮 Tic Tac Toe</h1>
+      <img class="logo"
+        src="imagenes/png-clipart-tic-tac-toe-oxo-cross-round-chokdi-mindu-tic-tac-toe-new-tic-tac-toe-xo-game-chess-game-game-angle-removebg-preview.png"
+        alt="png de logo">
+    </div>
+    <!-- Opción PvP -->
+    <div class="menu-section">
+      <img class="pvpimage" src="imagenes/1pvp1.png" alt="Icono del pvp no carga">
+      <button onclick="toggleSection('pvpOptions')">1 vs 1</button>
+      <ul id="pvpOptions" class="Oculto">
+        <li>
+          <label>Nombre Jugador X:</label>
+          <input id="Jugador1" type="text" placeholder="Jugador 1">
+        </li>
+        <li>
+          <label>Nombre Jugador O:</label>
+          <input id="Jugador2" type="text" placeholder="Jugador 2">
+        </li>
+        <li>
+          <button id="btnIniciar" onclick="Iniciar('pvp')" class="Iniciar"><a>Iniciar</a></button>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Opción CPU -->
+    <div class="menu-section">
+      <img class="cpuimage" src="imagenes/vs cpu.png" alt="Icono del pvp no carga">
+      <button onclick="toggleSection('cpuOptions')">Vs CPU</button>
+      <ul id="cpuOptions" class="Oculto">
+        <li>
+          <label>Nombre Jugador X:</label>
+          <input id="Jugador1vrsCpu" type="text" placeholder="Jugador 1">
+        </li>
+        <li class="btnsDificultad">
+        </li>
+        <li>
+          <button id="btnCpu" class="Iniciar"><a>Iniciar</a></button>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Campeonato -->
+    <div class="menu-section">
+      <img class="iconoCampeonato" src="imagenes/corona.jpg" alt="Icono del Campeonato">
+      <button id="CampeonatOptions">Campeonato</button>
+    </div>
+
+
+
+
+    <!-- Ganadores -->
+    <div class="menu-section">
+      <img class="trofeo" src="imagenes/trofi.jpg" alt="Imagen del trofeo">
+      <button id="btnTablaGanadores">Ganadores</button>
+    </div>
+  </div>
+
+  <script src="Menu-Del-Gato.js"></script>
+
+</body>
+
+</html>
